@@ -1,0 +1,140 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>MediCare - Informasi Kesehatan & Pengingat Obat</title>
+    
+    <!-- Inisialisasi tema cepat untuk mencegah flash putih -->
+    <script>
+    (function() {
+        const theme = localStorage.getItem('medicare-theme') || 'light';
+        document.documentElement.setAttribute('data-theme', theme);
+    })();
+    </script>
+    
+    <link rel="stylesheet" href="lib/bootstrap.min.css">
+    <link rel="stylesheet" href="assets/css/style.css">
+</head>
+<body>
+    <!-- Navbar -->
+    <nav class="navbar navbar-expand-lg navbar-light bg-light shadow-sm">
+        <div class="container">
+            <a class="navbar-brand fw-bold" href="index.html">
+                💊 <span class="text-primary">Medi</span><span class="text-success">Care</span>
+            </a>
+            <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav">
+                <span class="navbar-toggler-icon"></span>
+            </button>
+            <div class="collapse navbar-collapse" id="navbarNav">
+                <ul class="navbar-nav ms-auto">
+                    <li class="nav-item">
+                        <a class="nav-link active" href="index.html">Beranda</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link" href="obat.html">Cari Obat</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link" href="pengingat.html">Pengingat</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link" href="artikel.html">Artikel</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link" href="penyakit.html">Penyakit</a>
+                    </li>
+                    <li class="nav-item">
+                        <button class="btn btn-sm btn-outline-secondary ms-2" id="themeToggle">
+                            🌙 Mode
+                        </button>
+                    </li>
+                </ul>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Hero Section -->
+    <section class="hero-section py-5">
+        <div class="container">
+            <div class="row align-items-center">
+                <div class="col-lg-6">
+                    <h1 class="display-4 fw-bold mb-3">Selamat Datang di <span class="text-primary">MediCare</span></h1>
+                    <p class="lead mb-4">Pusat informasi obat dan kesehatan untuk masyarakat Indonesia. Akses informasi kesehatan kapan saja, tanpa internet!</p>
+                    <div class="d-flex gap-3">
+                        <a href="obat.html" class="btn btn-primary btn-lg">🔍 Cari Obat</a>
+                        <a href="artikel.html" class="btn btn-outline-success btn-lg">📚 Baca Artikel</a>
+                    </div>
+                </div>
+                <div class="col-lg-6 text-center mt-4 mt-lg-0">
+                    <div class="hero-image">
+                        <span style="font-size: 200px;">💊</span>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Tips Harian -->
+    <section class="tips-section py-4 bg-light">
+        <div class="container">
+            <div class="card border-0 shadow-sm" id="dailyTipCard">
+                <div class="card-body">
+                    <h5 class="card-title text-primary mb-3">💡 Tips Kesehatan Hari Ini</h5>
+                    <p class="card-text" id="dailyTip">Memuat tips...</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Fitur Utama -->
+    <section class="features-section py-5">
+        <div class="container">
+            <h2 class="text-center mb-5 fw-bold">Fitur Unggulan</h2>
+            <div class="row g-4">
+                <div class="col-md-4">
+                    <div class="card h-100 border-0 shadow-sm feature-card">
+                        <div class="card-body text-center">
+                            <div class="feature-icon mb-3">🔍</div>
+                            <h5 class="card-title">Pencarian Obat</h5>
+                            <p class="card-text">Cari informasi lengkap tentang obat-obatan umum, dosis, dan peringatannya.</p>
+                            <a href="obat.html" class="btn btn-outline-primary">Mulai Cari</a>
+                        </div>
+                    </div>
+                </div>
+                <div class="col-md-4">
+                    <div class="card h-100 border-0 shadow-sm feature-card">
+                        <div class="card-body text-center">
+                            <div class="feature-icon mb-3">⏰</div>
+                            <h5 class="card-title">Pengingat Obat</h5>
+                            <p class="card-text">Atur jadwal minum obat dan dapatkan notifikasi tepat waktu.</p>
+                            <a href="pengingat.html" class="btn btn-outline-primary">Atur Pengingat</a>
+                        </div>
+                    </div>
+                </div>
+                <div class="col-md-4">
+                    <div class="card h-100 border-0 shadow-sm feature-card">
+                        <div class="card-body text-center">
+                            <div class="feature-icon mb-3">📚</div>
+                            <h5 class="card-title">Artikel Kesehatan</h5>
+                            <p class="card-text">Baca artikel tentang pola hidup sehat, gizi, dan pertolongan pertama.</p>
+                            <a href="artikel.html" class="btn btn-outline-primary">Baca Artikel</a>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="bg-dark text-white py-4 mt-5">
+        <div class="container text-center">
+            <p class="mb-0">💊 <strong>MediCare</strong> - Pusat Informasi Kesehatan Warga</p>
+            <p class="small mb-0 mt-2">Dibuat untuk meningkatkan kesadaran kesehatan masyarakat Indonesia</p>
+        </div>
+    </footer>
+
+    <script src="lib/bootstrap.bundle.min.js"></script>
+    <script src="js/data.js"></script>
+    <script src="js/main.js"></script>
+</body>
+</html>

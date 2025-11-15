@@ -1,0 +1,152 @@
+[
+  {
+    "id": 1,
+    "tip": "💧 Minum segelas air putih setelah bangun tidur untuk membantu rehidrasi tubuh dan meningkatkan metabolisme.",
+    "kategori": "hidrasi"
+  },
+  {
+    "id": 2,
+    "tip": "🚶‍♀️ Jalan kaki selama 10 menit setelah makan membantu pencernaan dan mengontrol kadar gula darah.",
+    "kategori": "olahraga"
+  },
+  {
+    "id": 3,
+    "tip": "🧘‍♂️ Lakukan pernapasan dalam selama 5 menit untuk mengurangi stres dan meningkatkan fokus.",
+    "kategori": "mental"
+  },
+  {
+    "id": 4,
+    "tip": "🥗 Isi setengah piring Anda dengan sayuran saat makan untuk memenuhi kebutuhan serat dan vitamin harian.",
+    "kategori": "nutrisi"
+  },
+  {
+    "id": 5,
+    "tip": "😴 Matikan gadget 1 jam sebelum tidur untuk meningkatkan kualitas tidur dan produksi melatonin.",
+    "kategori": "tidur"
+  },
+  {
+    "id": 6,
+    "tip": "🧼 Cuci tangan selama 20 detik dengan sabun, setara dengan menyanyikan lagu 'Selamat Ulang Tahun' 2 kali.",
+    "kategori": "kebersihan"
+  },
+  {
+    "id": 7,
+    "tip": "🍎 Konsumsi buah segar sebagai camilan instead of makanan olahan untuk asupan vitamin alami.",
+    "kategori": "nutrisi"
+  },
+  {
+    "id": 8,
+    "tip": "💪 Lakukan peregangan selama 5 menit setiap pagi untuk meningkatkan fleksibilitas dan energi sepanjang hari.",
+    "kategori": "olahraga"
+  },
+  {
+    "id": 9,
+    "tip": "🌞 Dapatkan paparan sinar matahari pagi selama 15-20 menit untuk produksi vitamin D alami.",
+    "kategori": "vitamin"
+  },
+  {
+    "id": 10,
+    "tip": "🫖 Minum teh hijau atau herbal tanpa gula sebagai alternatif minuman sehat pengganti kopi berlebihan.",
+    "kategori": "hidrasi"
+  },
+  {
+    "id": 11,
+    "tip": "🦷 Sikat gigi 2 kali sehari dan gunakan dental floss untuk mencegah penyakit gusi dan karies.",
+    "kategori": "kebersihan"
+  },
+  {
+    "id": 12,
+    "tip": "📱 Terapkan aturan 20-20-20: Setiap 20 menit, lihat objek sejauh 20 kaki selama 20 detik untuk kesehatan mata.",
+    "kategori": "mata"
+  },
+  {
+    "id": 13,
+    "tip": "🥜 Konsumsi kacang-kacangan sebagai sumber protein nabati dan lemak sehat untuk jantung.",
+    "kategori": "nutrisi"
+  },
+  {
+    "id": 14,
+    "tip": "🧘 Praktikkan gratitude journaling: tulis 3 hal yang disyukuri setiap hari untuk kesehatan mental.",
+    "kategori": "mental"
+  },
+  {
+    "id": 15,
+    "tip": "🚫 Hindari merokok dan batasi konsumsi alkohol untuk menjaga kesehatan paru-paru dan liver.",
+    "kategori": "lifestyle"
+  },
+  {
+    "id": 16,
+    "tip": "🏃‍♂️ Naik tangga instead of lift untuk aktivitas kardio ringan dalam rutinitas sehari-hari.",
+    "kategori": "olahraga"
+  },
+  {
+    "id": 17,
+    "tip": "🧊 Kompres dingin selama 15-20 menit untuk mengurangi pembengkakan dan nyeri pada cedera akut.",
+    "kategori": "pertolongan"
+  },
+  {
+    "id": 18,
+    "tip": "🍯 Gunakan madu alami sebagai pengganti gula untuk minuman, lebih sehat dan mengandung antioksidan.",
+    "kategori": "nutrisi"
+  },
+  {
+    "id": 19,
+    "tip": "🛁 Mandi air hangat sebelum tidur membantu relaksasi otot dan mempersiapkan tubuh untuk tidur.",
+    "kategori": "tidur"
+  },
+  {
+    "id": 20,
+    "tip": "🥛 Minum susu atau konsumsi yogurt untuk memenuhi kebutuhan kalsium dan menjaga kesehatan tulang.",
+    "kategori": "nutrisi"
+  },
+  {
+    "id": 21,
+    "tip": "🌿 Tanam tanaman hijau di rumah untuk meningkatkan kualitas udara dan mengurangi stres.",
+    "kategori": "lingkungan"
+  },
+  {
+    "id": 22,
+    "tip": "⏰ Makan dalam porsi kecil tapi sering (5-6 kali sehari) untuk menjaga metabolisme tetap aktif.",
+    "kategori": "nutrisi"
+  },
+  {
+    "id": 23,
+    "tip": "🔥 Jika terjadi luka bakar ringan, segera siram dengan air dingin selama 10-20 menit.",
+    "kategori": "pertolongan"
+  },
+  {
+    "id": 24,
+    "tip": "🎵 Dengarkan musik yang menenangkan untuk mengurangi stres dan meningkatkan mood positif.",
+    "kategori": "mental"
+  },
+  {
+    "id": 25,
+    "tip": "🥵 Saat demam, kompres dengan air hangat (bukan dingin) untuk membantu menurunkan suhu tubuh.",
+    "kategori": "pertolongan"
+  },
+  {
+    "id": 26,
+    "tip": "👥 Sosialisasi dengan keluarga dan teman secara teratur untuk menjaga kesehatan mental dan emosional.",
+    "kategori": "mental"
+  },
+  {
+    "id": 27,
+    "tip": "🧴 Gunakan hand sanitizer dengan kandungan alkohol minimal 60% jika tidak ada sabun dan air.",
+    "kategori": "kebersihan"
+  },
+  {
+    "id": 28,
+    "tip": "🍌 Konsumsi pisang sebelum olahraga sebagai sumber energi alami dan kalium untuk otot.",
+    "kategori": "olahraga"
+  },
+  {
+    "id": 29,
+    "tip": "📚 Baca buku atau lakukan aktivitas kreatif untuk menjaga kesehatan kognitif dan mengurangi risiko demensia.",
+    "kategori": "mental"
+  },
+  {
+    "id": 30,
+    "tip": "🌡️ Cek tekanan darah secara rutin, terutama jika memiliki riwayat keluarga dengan hipertensi.",
+    "kategori": "monitoring"
+  }
+]

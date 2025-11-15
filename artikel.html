@@ -1,0 +1,124 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Artikel Kesehatan - MediCare</title>
+    
+    <!-- Inisialisasi tema cepat untuk mencegah flash putih -->
+    <script>
+    (function() {
+        const theme = localStorage.getItem('medicare-theme') || 'light';
+        document.documentElement.setAttribute('data-theme', theme);
+    })();
+    </script>
+    
+    <link rel="stylesheet" href="lib/bootstrap.min.css">
+    <link rel="stylesheet" href="assets/css/style.css">
+</head>
+<body>
+    <!-- Navbar -->
+    <nav class="navbar navbar-expand-lg navbar-light bg-light shadow-sm">
+        <div class="container">
+            <a class="navbar-brand fw-bold" href="index.html">
+                💊 <span class="text-primary">Medi</span><span class="text-success">Care</span>
+            </a>
+            <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav">
+                <span class="navbar-toggler-icon"></span>
+            </button>
+            <div class="collapse navbar-collapse" id="navbarNav">
+                <ul class="navbar-nav ms-auto">
+                    <li class="nav-item">
+                        <a class="nav-link" href="index.html">Beranda</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link" href="obat.html">Cari Obat</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link" href="pengingat.html">Pengingat</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link active" href="artikel.html">Artikel</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link" href="penyakit.html">Penyakit</a>
+                    </li>
+                    <li class="nav-item">
+                        <button class="btn btn-sm btn-outline-secondary ms-2" id="themeToggle">
+                            🌙 Mode
+                        </button>
+                    </li>
+                </ul>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Article Section -->
+    <section class="article-section py-5">
+        <div class="container">
+            <h1 class="text-center mb-4">📚 Artikel Kesehatan</h1>
+            <p class="text-center text-muted mb-5">Baca artikel tentang pola hidup sehat dan tips kesehatan</p>
+
+            <!-- Filter Kategori -->
+            <div class="row justify-content-center mb-4">
+                <div class="col-lg-8">
+                    <div class="d-flex flex-wrap gap-2 justify-content-center">
+                        <button class="btn btn-sm btn-outline-secondary category-btn active" data-category="semua">Semua</button>
+                        <button class="btn btn-sm btn-outline-secondary category-btn" data-category="pola-hidup">Pola Hidup Sehat</button>
+                        <button class="btn btn-sm btn-outline-secondary category-btn" data-category="gizi">Gizi & Nutrisi</button>
+                        <button class="btn btn-sm btn-outline-secondary category-btn" data-category="pertolongan">Pertolongan Pertama</button>
+                        <button class="btn btn-sm btn-outline-secondary category-btn" data-category="penyakit">Pencegahan Penyakit</button>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Artikel Grid -->
+            <div id="articleGrid" class="row g-4">
+                <!-- Articles will be inserted here by JavaScript -->
+            </div>
+
+            <!-- Load More Button -->
+            <div class="text-center mt-5">
+                <button class="btn btn-outline-primary btn-lg" id="loadMoreBtn">
+                    🔄 Muat Artikel Lainnya
+                </button>
+            </div>
+        </div>
+    </section>
+
+    <!-- Modal Detail Artikel -->
+    <div class="modal fade" id="articleModal" tabindex="-1">
+        <div class="modal-dialog modal-lg modal-dialog-scrollable">
+            <div class="modal-content">
+                <div class="modal-header">
+                    <h5 class="modal-title" id="modalArticleTitle"></h5>
+                    <button type="button" class="btn-close" data-bs-dismiss="modal"></button>
+                </div>
+                <div class="modal-body">
+                    <div class="mb-3">
+                        <span class="badge bg-primary" id="modalArticleCategory"></span>
+                        <span class="text-muted ms-2" id="modalArticleDate"></span>
+                    </div>
+                    <div id="modalArticleContent"></div>
+                </div>
+                <div class="modal-footer">
+                    <button type="button" class="btn btn-secondary" data-bs-dismiss="modal">Tutup</button>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <!-- Footer -->
+    <footer class="bg-dark text-white py-4 mt-5">
+        <div class="container text-center">
+            <p class="mb-0">💊 <strong>MediCare</strong> - Pusat Informasi Kesehatan Warga</p>
+            <p class="small mb-0 mt-2">Dibuat untuk meningkatkan kesadaran kesehatan masyarakat Indonesia</p>
+        </div>
+    </footer>
+
+    <script src="lib/bootstrap.bundle.min.js"></script>
+    <script src="js/data.js"></script>
+    <script src="js/main.js"></script>
+    <script src="js/artikel.js"></script>
+</body>
+</html>

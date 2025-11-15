@@ -1,0 +1,104 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Pencarian Penyakit - MediCare</title>
+    
+    <!-- Inisialisasi tema cepat untuk mencegah flash putih -->
+    <script>
+    (function() {
+        const theme = localStorage.getItem('medicare-theme') || 'light';
+        document.documentElement.setAttribute('data-theme', theme);
+    })();
+    </script>
+    
+    <link rel="stylesheet" href="lib/bootstrap.min.css">
+    <link rel="stylesheet" href="assets/css/style.css">
+</head>
+<body>
+    <!-- Navbar -->
+    <nav class="navbar navbar-expand-lg navbar-light bg-light shadow-sm">
+        <div class="container">
+            <a class="navbar-brand fw-bold" href="index.html">
+                💊 <span class="text-primary">Medi</span><span class="text-success">Care</span>
+            </a>
+            <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav">
+                <span class="navbar-toggler-icon"></span>
+            </button>
+            <div class="collapse navbar-collapse" id="navbarNav">
+                <ul class="navbar-nav ms-auto">
+                    <li class="nav-item">
+                        <a class="nav-link" href="index.html">Beranda</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link" href="obat.html">Cari Obat</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link" href="pengingat.html">Pengingat</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link" href="artikel.html">Artikel</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link active" href="penyakit.html">Penyakit</a>
+                    </li>
+                    <li class="nav-item">
+                        <button class="btn btn-sm btn-outline-secondary ms-2" id="themeToggle">
+                            🌙 Mode
+                        </button>
+                    </li>
+                </ul>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Disease Section -->
+    <section class="py-5">
+        <div class="container">
+            <h1 class="text-center mb-3">🩺 Cari Penyakit & Rekomendasi Obat</h1>
+            <p class="text-center text-muted mb-4">Ketik keluhan atau nama penyakit. Contoh: demam, batuk, maag, alergi, pilek, sakit gigi.</p>
+
+            <div class="row justify-content-center mb-4">
+                <div class="col-lg-8">
+                    <div class="input-group shadow-sm">
+                        <input type="text" id="diseaseInput" class="form-control" placeholder="Saya sakit demam..." aria-label="Cari penyakit">
+                        <button class="btn btn-primary" id="diseaseSearchBtn">Cari</button>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Quick chips -->
+            <div class="row justify-content-center mb-4">
+                <div class="col-lg-8">
+                    <div id="quickChips" class="d-flex flex-wrap gap-2 justify-content-center"></div>
+                </div>
+            </div>
+
+            <!-- Results -->
+            <div id="diseaseResults" class="row g-4"></div>
+            <div id="noDiseaseResults" class="text-center py-5" style="display:none;">
+                <div class="text-muted">
+                    <span style="font-size: 80px;">🩺</span>
+                    <h4 class="mt-3">Tidak ditemukan penyakit yang sesuai</h4>
+                    <p>Coba gunakan kata kunci lain, misalnya: demam, batuk, alergi, maag, diare.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="bg-dark text-white py-4 mt-5">
+        <div class="container text-center">
+            <p class="mb-0">💊 <strong>MediCare</strong> - Pusat Informasi Kesehatan Warga</p>
+            <p class="small mb-0 mt-2">Dibuat untuk meningkatkan kesadaran kesehatan masyarakat Indonesia</p>
+        </div>
+    </footer>
+
+    <script src="lib/bootstrap.bundle.min.js"></script>
+    <script src="js/data.js"></script>
+    <script src="js/main.js"></script>
+    <script src="js/obat.js"></script>
+    <script src="js/penyakit.js"></script>
+</body>
+</html>

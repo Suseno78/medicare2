@@ -1,0 +1,173 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Pengingat Obat - MediCare</title>
+    
+    <!-- Inisialisasi tema cepat untuk mencegah flash putih -->
+    <script>
+    (function() {
+        const theme = localStorage.getItem('medicare-theme') || 'light';
+        document.documentElement.setAttribute('data-theme', theme);
+    })();
+    </script>
+    
+    <link rel="stylesheet" href="lib/bootstrap.min.css">
+    <link rel="stylesheet" href="assets/css/style.css">
+</head>
+<body>
+    <!-- Navbar -->
+    <nav class="navbar navbar-expand-lg navbar-light bg-light shadow-sm">
+        <div class="container">
+            <a class="navbar-brand fw-bold" href="index.html">
+                💊 <span class="text-primary">Medi</span><span class="text-success">Care</span>
+            </a>
+            <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav">
+                <span class="navbar-toggler-icon"></span>
+            </button>
+            <div class="collapse navbar-collapse" id="navbarNav">
+                <ul class="navbar-nav ms-auto">
+                    <li class="nav-item">
+                        <a class="nav-link" href="index.html">Beranda</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link" href="obat.html">Cari Obat</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link active" href="pengingat.html">Pengingat</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link" href="artikel.html">Artikel</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link" href="penyakit.html">Penyakit</a>
+                    </li>
+                    <li class="nav-item">
+                        <button class="btn btn-sm btn-outline-secondary ms-2" id="themeToggle">
+                            🌙 Mode
+                        </button>
+                    </li>
+                </ul>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Partikel animasi medis -->
+    <div class="medical-particles">
+        <div class="particle"></div>
+        <div class="particle"></div>
+        <div class="particle"></div>
+        <div class="particle"></div>
+        <div class="particle"></div>
+        <div class="particle"></div>
+        <div class="particle"></div>
+        <div class="particle"></div>
+        <div class="particle"></div>
+    </div>
+
+    <!-- Reminder Section -->
+    <section class="reminder-section py-5 position-relative">
+        <div class="pattern-overlay"></div>
+        <div class="container">
+            <h1 class="text-center mb-4 gradient-header medicine-bottle">⏰ Pengingat Minum Obat</h1>
+            <p class="text-center text-muted mb-5">Atur jadwal minum obat agar tidak terlewat dengan sistem pengingat pintar</p>
+
+            <div class="row">
+                <!-- Form Tambah Pengingat -->
+                <div class="col-lg-5 mb-4">
+                    <div class="modern-card glass-card">
+                        <div class="card-body">
+                            <h5 class="card-title mb-4 gradient-header">➕ Tambah Pengingat Baru</h5>
+                            <form id="reminderForm">
+                                <div class="mb-3">
+                                    <label for="medicineName" class="form-label">Nama Obat</label>
+                                    <input type="text" class="form-control" id="medicineName" name="medicineName" placeholder="Contoh: Paracetamol" required>
+                                </div>
+                                <div class="mb-3">
+                                    <label for="dosage" class="form-label">Dosis</label>
+                                    <input type="text" class="form-control" id="dosage" name="dosage" placeholder="Contoh: 500mg" required>
+                                </div>
+                                <div class="mb-3">
+                                    <label for="frequency" class="form-label">Frekuensi (jam)</label>
+                                    <select class="form-select" id="frequency" name="frequency" required>
+                                        <option value="">Pilih frekuensi...</option>
+                                        <option value="4">Setiap 4 jam</option>
+                                        <option value="6">Setiap 6 jam</option>
+                                        <option value="8">Setiap 8 jam</option>
+                                        <option value="12">Setiap 12 jam</option>
+                                        <option value="24">Setiap 24 jam</option>
+                                    </select>
+                                </div>
+                                <div class="mb-3">
+                                    <label for="startTime" class="form-label">Waktu Mulai</label>
+                                    <input type="time" class="form-control" id="startTime" name="startTime" required>
+                                </div>
+                                <div class="mb-3">
+                                    <label for="notes" class="form-label">Catatan (opsional)</label>
+                                    <textarea class="form-control" id="notes" name="notes" rows="2" placeholder="Contoh: Diminum setelah makan"></textarea>
+                                </div>
+                                <div class="d-grid gap-2">
+                                    <button type="submit" class="btn btn-enhanced">Simpan Pengingat</button>
+                                    <button type="button" class="btn btn-outline-info btn-sm" onclick="testForm()">🧪 Test Form</button>
+                                </div>
+                            </form>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Daftar Pengingat -->
+                <div class="col-lg-7">
+                    <div class="modern-card">
+                        <div class="card-body">
+                            <h5 class="card-title mb-4 gradient-header">📋 Daftar Pengingat Aktif</h5>
+                            <div id="reminderList">
+                                <!-- Reminders will be inserted here by JavaScript -->
+                            </div>
+                            <div id="noReminders" class="text-center py-5">
+                                <span style="font-size: 60px;">⏰</span>
+                                <p class="text-muted mt-3">Belum ada pengingat. Tambahkan pengingat pertama Anda!</p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Modal Notifikasi -->
+    <div class="modal fade" id="reminderModal" tabindex="-1">
+        <div class="modal-dialog modal-dialog-centered">
+            <div class="modal-content">
+                <div class="modal-header bg-primary text-white">
+                    <h5 class="modal-title">⏰ Waktunya Minum Obat!</h5>
+                    <button type="button" class="btn-close btn-close-white" data-bs-dismiss="modal"></button>
+                </div>
+                <div class="modal-body text-center py-4">
+                    <div style="font-size: 60px;">💊</div>
+                    <h4 class="mt-3" id="modalMedicineName"></h4>
+                    <p class="text-muted" id="modalDosage"></p>
+                    <p id="modalNotes"></p>
+                </div>
+                <div class="modal-footer">
+                    <button type="button" class="btn btn-success" data-bs-dismiss="modal">Sudah Diminum</button>
+                    <button type="button" class="btn btn-secondary" data-bs-dismiss="modal">Ingatkan Nanti</button>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <!-- Footer -->
+    <footer class="bg-dark text-white py-4 mt-5">
+        <div class="container text-center">
+            <p class="mb-0">💊 <strong>MediCare</strong> - Pusat Informasi Kesehatan Warga</p>
+            <p class="small mb-0 mt-2">Dibuat untuk meningkatkan kesadaran kesehatan masyarakat Indonesia</p>
+        </div>
+    </footer>
+
+    <script src="lib/bootstrap.bundle.min.js"></script>
+    <script src="js/data.js"></script>
+    <script src="js/main.js"></script>
+    <script src="js/pengingat.js"></script>
+</body>
+</html>

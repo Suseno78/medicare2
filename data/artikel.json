@@ -1,0 +1,62 @@
+[
+  {
+    "id": 1,
+    "judul": "7 Kebiasaan Hidup Sehat yang Mudah Diterapkan",
+    "kategori": "pola-hidup",
+    "icon": "🌱",
+    "ringkasan": "Pelajari kebiasaan sederhana yang dapat meningkatkan kualitas hidup Anda setiap hari.",
+    "tanggal": "2024-01-15",
+    "durasi_baca": "5 menit",
+    "konten": "<h4>1. Minum Air Putih yang Cukup</h4><p>Minumlah minimal 8 gelas air putih per hari. Air membantu metabolisme tubuh, menjaga suhu tubuh, dan membuang racun.</p><h4>2. Tidur 7-8 Jam Setiap Malam</h4><p>Tidur cukup membantu pemulihan tubuh, meningkatkan konsentrasi, dan memperkuat sistem imun.</p><h4>3. Konsumsi Buah dan Sayur</h4><p>Target 5 porsi buah dan sayur per hari untuk memenuhi kebutuhan vitamin, mineral, dan serat.</p><h4>4. Olahraga Teratur</h4><p>Minimal 30 menit aktivitas fisik per hari, bisa jalan kaki, jogging, atau naik turun tangga.</p><h4>5. Kelola Stres dengan Baik</h4><p>Lakukan meditasi, yoga, atau hobi yang menyenangkan untuk mengurangi stres.</p><h4>6. Jaga Kebersihan Tangan</h4><p>Cuci tangan dengan sabun minimal 20 detik, terutama sebelum makan dan setelah beraktivitas.</p><h4>7. Batasi Konsumsi Gula dan Garam</h4><p>Kurangi makanan dan minuman tinggi gula serta garam berlebih untuk mencegah penyakit kronis.</p>"
+  },
+  {
+    "id": 2,
+    "judul": "Pertolongan Pertama: Cara Menangani Luka Bakar",
+    "kategori": "pertolongan",
+    "icon": "🚑",
+    "ringkasan": "Panduan lengkap menangani luka bakar ringan di rumah dengan aman dan efektif.",
+    "tanggal": "2024-01-12",
+    "durasi_baca": "4 menit",
+    "konten": "<h4>Langkah-langkah Pertolongan Pertama Luka Bakar:</h4><h5>1. Dinginkan Area yang Terbakar</h5><p>Siram luka dengan air dingin mengalir selama 10-20 menit. Jangan gunakan es atau air es.</p><h5>2. Lepaskan Aksesori</h5><p>Lepaskan cincin, gelang, atau pakaian di sekitar area luka sebelum terjadi pembengkakan.</p><h5>3. Jangan Pecahkan Lepuhan</h5><p>Biarkan lepuhan utuh untuk mencegah infeksi. Jika pecah sendiri, jangan kupas kulitnya.</p><h5>4. Bersihkan dan Tutup Luka</h5><p>Bersihkan lembut dengan air, keringkan, lalu tutup dengan kain bersih atau perban steril.</p><h5>5. Kelola Nyeri</h5><p>Berikan paracetamol atau ibuprofen sesuai dosis untuk mengurangi nyeri dan peradangan.</p><h4>Kapan Harus ke Dokter:</h4><ul><li>Luka bakar lebih luas dari telapak tangan</li><li>Luka bakar derajat 2 atau 3</li><li>Terdapat tanda infeksi (nanah, demam)</li><li>Luka tidak sembuh dalam 2 minggu</li></ul>"
+  },
+  {
+    "id": 3,
+    "judul": "Gizi Seimbang: Panduan Menu Harian yang Tepat",
+    "kategori": "gizi",
+    "icon": "🍎",
+    "ringkasan": "Belajar menyusun menu makanan sehari-hari yang bergizi seimbang untuk keluarga.",
+    "tanggal": "2024-01-10",
+    "durasi_baca": "6 menit",
+    "konten": "<h4>Prinsip Gizi Seimbang (Pedoman Isi Piringku):</h4><h5>Karbohidrat (1/2 piring)</h5><p>Nasi, roti, kentang, pasta sebagai sumber energi utama. Pilih karbohidrat kompleks seperti nasi merah.</p><h5>Protein (1/4 piring)</h5><p>Daging, ikan, telur, tahu, tempe untuk pertumbuhan dan perbaikan sel tubuh.</p><h5>Sayuran (1/4 piring)</h5><p>Sayuran hijau, wortel, tomat untuk vitamin, mineral, dan serat.</p><h4>Menu Contoh Sehari:</h4><h5>Sarapan:</h5><p>Nasi + telur ceplok + sayur bayam + pisang</p><h5>Makan Siang:</h5><p>Nasi + ikan bakar + sayur asem + pepaya</p><h5>Makan Malam:</h5><p>Nasi + ayam goreng + gado-gado + jeruk</p><h4>Tips Tambahan:</h4><ul><li>Minum air putih 8 gelas per hari</li><li>Batasi gula, garam, dan lemak</li><li>Variasikan jenis makanan setiap hari</li><li>Hindari makanan olahan berlebihan</li></ul>"
+  },
+  {
+    "id": 4,
+    "judul": "Cara Mencegah Flu dan Batuk di Musim Hujan",
+    "kategori": "penyakit",
+    "icon": "🌧️",
+    "ringkasan": "Tips efektif menjaga daya tahan tubuh saat musim hujan untuk terhindar dari flu dan batuk.",
+    "tanggal": "2024-01-08",
+    "durasi_baca": "4 menit",
+    "konten": "<h4>Strategi Pencegahan Flu dan Batuk:</h4><h5>1. Jaga Kebersihan Diri</h5><p>Cuci tangan secara teratur dengan sabun, hindari menyentuh wajah dengan tangan kotor.</p><h5>2. Konsumsi Makanan Bergizi</h5><p>Perbanyak buah-buahan kaya vitamin C seperti jeruk, kiwi, dan stroberi.</p><h5>3. Istirahat yang Cukup</h5><p>Tidur 7-8 jam per malam untuk menjaga sistem imun tetap optimal.</p><h5>4. Olahraga Ringan</h5><p>Lakukan aktivitas fisik ringan seperti jalan pagi atau yoga untuk meningkatkan daya tahan tubuh.</p><h5>5. Hindari Kerumunan</h5><p>Batasi kontak dengan orang sakit, gunakan masker saat berada di tempat ramai.</p><h4>Makanan Penambah Imun:</h4><ul><li>Jahe dan kunyit untuk anti-inflamasi alami</li><li>Bawang putih untuk antibakteri</li><li>Yogurt untuk probiotik</li><li>Teh hijau untuk antioksidan</li><li>Madu untuk meredakan tenggorokan</li></ul><h4>Tanda Harus ke Dokter:</h4><p>Jika demam di atas 38°C selama lebih dari 3 hari, batuk berdarah, atau sesak napas.</p>"
+  },
+  {
+    "id": 5,
+    "judul": "Manfaat Olahraga Rutin untuk Kesehatan Mental",
+    "kategori": "pola-hidup",
+    "icon": "🏃",
+    "ringkasan": "Temukan bagaimana olahraga dapat meningkatkan mood dan mengurangi stres dalam kehidupan sehari-hari.",
+    "tanggal": "2024-01-05",
+    "durasi_baca": "5 menit",
+    "konten": "<h4>Manfaat Olahraga untuk Kesehatan Mental:</h4><h5>1. Melepaskan Endorfin</h5><p>Olahraga memicu pelepasan hormon endorfin yang memberikan perasaan bahagia dan mengurangi persepsi nyeri.</p><h5>2. Mengurangi Stres dan Kecemasan</h5><p>Aktivitas fisik membantu menurunkan kadar kortisol (hormon stres) dalam tubuh.</p><h5>3. Meningkatkan Kualitas Tidur</h5><p>Olahraga teratur membantu mengatur siklus tidur dan membuat tidur lebih nyenyak.</p><h5>4. Meningkatkan Rasa Percaya Diri</h5><p>Pencapaian target olahraga meningkatkan self-esteem dan body image positif.</p><h4>Jenis Olahraga untuk Kesehatan Mental:</h4><ul><li><strong>Aerobik:</strong> Jogging, bersepeda, berenang (30 menit, 3-5x seminggu)</li><li><strong>Yoga:</strong> Menggabungkan gerakan dengan meditasi</li><li><strong>Jalan Kaki:</strong> Mudah dilakukan, minimal 10.000 langkah per hari</li><li><strong>Angkat Beban:</strong> Meningkatkan kekuatan dan kepercayaan diri</li></ul><h4>Tips Memulai:</h4><p>Mulai dengan 15-20 menit per hari, pilih aktivitas yang disukai, ajak teman atau keluarga, dan tetapkan target realistis.</p>"
+  },
+  {
+    "id": 6,
+    "judul": "Pertolongan Pertama: Mengatasi Tersedak",
+    "kategori": "pertolongan",
+    "icon": "🆘",
+    "ringkasan": "Langkah-langkah penting untuk membantu seseorang yang tersedak makanan atau benda asing.",
+    "tanggal": "2024-01-03",
+    "durasi_baca": "3 menit",
+    "konten": "<h4>Tanda-tanda Tersedak:</h4><ul><li>Tidak bisa berbicara atau mengeluarkan suara</li><li>Kesulitan bernapas atau napas berbunyi</li><li>Wajah memerah kemudian membiru</li><li>Tangan mencengkeram tenggorokan</li></ul><h4>Langkah Pertolongan (Heimlich Maneuver):</h4><h5>1. Posisikan Diri</h5><p>Berdiri di belakang korban, rangkul pinggang dengan kedua tangan.</p><h5>2. Bentuk Kepalan</h5><p>Buat kepalan tangan, letakkan di atas pusar korban, di bawah tulang rusuk.</p><h5>3. Lakukan Hentakan</h5><p>Berikan 5 hentakan kuat ke arah dalam dan ke atas secara bergantian dengan 5 pukulan punggung.</p><h5>4. Ulangi Sampai Berhasil</h5><p>Terus lakukan hingga benda keluar atau korban tidak sadarkan diri.</p><h4>Untuk Bayi (di bawah 1 tahun):</h4><ol><li>Tengkurapkan bayi di lengan dengan kepala lebih rendah</li><li>Berikan 5 pukulan lembut di punggung dengan pangkal telapak tangan</li><li>Balik bayi, berikan 5 kompresi dada dengan 2 jari</li></ol><h4>Kapan Harus Memanggil Ambulans:</h4><p>Segera hubungi 118 atau 119 jika korban tidak sadarkan diri atau metode di atas tidak berhasil dalam 2-3 menit.</p>"
+  }
+]
